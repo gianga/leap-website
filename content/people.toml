@@ -46,6 +46,11 @@ group = "current"
 role = "All Our Chemical Relations Research Coordinator"
 
 [[person]]
+name = "Leah Fernandez"
+group = "current"
+role = "Undergraduate student"
+
+[[person]]
 name = "Morgan Frey"
 group = "current"
 role = "MSc student"
