@@ -96,6 +96,8 @@ role = "MSc student"
 photo = "arthi-v.jpg"
 bio = "Arthi (they/them) is an MSc student at the Institute for Resources, Environment, and Sustainability (IRES) at UBC, co-supervised by Dr. Amanda Giang and Dr. Alex Tavasoli. Prior to coming to UBC, they received their BS in Chemical Engineering from the University of Maryland in 2020 and worked in the semiconductor industry until 2026. Their research in LEAP is focussed on participatory design and implementation of safe and environmentally benign battery recycling processes. Their broader interest is in studying how resource demands for emerging technologies affect global communities and the environment and how community-informed engineering design can challenge existing power imbalances. Outside of research, Arthi has experience as a community organizer working on environmental justice campaigns."
 
+# ---------- Alumni ----------
+
 [[person]]
 name = "Dana James"
 group = "alumni"
