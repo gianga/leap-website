@@ -39,12 +39,17 @@ def entry_from_crossref(m, doi, theme):
         name = clean(f"{a['family']}, {initials}") if "family" in a else clean(a.get("name", ""))
         names.append(f"_{name}_" if is_member(a, people) else name)
     venue = (m.get("container-title") or [m.get("publisher", "")])[0]
+    venue = clean(venue)
+    if m.get("volume"):  # same style as the other entries: Journal, 12(3):45-67
+        venue += f", {m['volume']}" + (f"({m['issue']})" if m.get("issue") else "")
+        pages = m.get("page") or m.get("article-number")
+        venue += f":{pages}" if pages else ""
     return {
         "year": m["issued"]["date-parts"][0][0],
         "title": clean(m["title"][0]),
         "theme": theme,
         "authors": ", ".join(names),
-        "venue": clean(venue),
+        "venue": venue,
         "doi": doi,
     }
 
