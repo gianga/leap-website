@@ -22,6 +22,33 @@ PAGES = [  # (file name, menu label); the menu follows this order
     ("values", "Values"),
 ]
 AUTHOR_KEY = '<p class="key"><span class="lab">Underlined</span> authors are LEAP members. § marks co-first authors.</p>'
+GALLERY = """<p class="gallery-buttons" hidden><button type="button">Previous</button> <button type="button">Next</button></p>
+<div class="photos" role="region" aria-label="Photo gallery, scrolls sideways" tabindex="0">
+{{photos}}
+</div>
+<script>
+const row = document.querySelector(".photos"), photos = [...row.children];
+const bar = document.querySelector(".gallery-buttons"), [previous, next] = bar.children;
+let target = null, timer;  // target: the photo a click is still scrolling to
+const offset = i => photos[i].offsetLeft - photos[0].offsetLeft;
+const current = () => photos.findLastIndex((_, i) => offset(i) <= row.scrollLeft + 5);
+const update = () => {
+  previous.disabled = row.scrollLeft < 5;
+  next.disabled = row.scrollLeft > row.scrollWidth - row.clientWidth - 5;
+};
+const go = step => {
+  target = Math.min(Math.max((target ?? current()) + step, 0), photos.length - 1);
+  const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  row.scrollTo({left: offset(target), behavior: calm ? "auto" : "smooth"});
+};
+previous.onclick = () => go(row.scrollLeft > offset(target ?? current()) + 5 && target === null ? 0 : -1);
+next.onclick = () => go(1);
+row.onscroll = () => { update(); clearTimeout(timer); timer = setTimeout(() => target = null, 150); };
+addEventListener("load", update);
+addEventListener("resize", update);
+bar.hidden = false;
+update();
+</script>"""
 GROUPS = [("current", "Current members"), ("affiliate", "Affiliates"), ("alumni", "Alumni")]
 
 
@@ -125,7 +152,7 @@ def photos_html():
         src = check_image("photos", p["file"])
         cap = f'<figcaption>{escape(p["caption"])}</figcaption>' if p.get("caption") else ""
         figs.append(f'<figure><a href="{src}"><img src="{src}" alt="{escape(p.get("alt", ""))}" loading="lazy"></a>{cap}</figure>')
-    return '<div class="photos">' + "\n".join(figs) + "</div>"
+    return GALLERY.replace("{{photos}}", "\n".join(figs))
 
 
 GENERATED = {"people": people_html, "publications": publications_html, "photos": photos_html}

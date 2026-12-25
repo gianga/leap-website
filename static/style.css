@@ -74,9 +74,24 @@ img { max-width: 100%; }
 .extra { margin-left: .5rem; }
 summary { cursor: pointer; }
 
-.photos { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); gap: 1rem; }
-.photos figure { margin: 0; }
-.photos img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; border-radius: 4px; }
+/* One row that scrolls sideways, as wide as the window. Photos keep their shape and share one height. */
+.photos {
+  display: flex; gap: 1rem; width: 100vw; margin: 0 calc(-1 * var(--edge)); padding: 0 var(--edge) 1rem;
+  overflow-x: auto; scroll-snap-type: x proximity; scroll-padding: 0 var(--edge);
+}
+.photos figure { flex: none; margin: 0; scroll-snap-align: start; }
+.photos img {
+  display: block; width: auto; height: min(65vh, 36rem, 75vw - 1.5 * var(--edge)); min-height: 14rem;
+  max-width: calc(100vw - 2 * var(--edge)); aspect-ratio: auto 4 / 3;
+  object-fit: contain; object-position: left bottom; border-radius: 4px;
+}
+.photos figcaption { width: 0; min-width: 100%; }
+.gallery-buttons button {
+  font: inherit; color: var(--accent); background: none; cursor: pointer;
+  border: 1px solid var(--line); border-radius: 4px; padding: .3rem .9rem;
+}
+.gallery-buttons button:hover { border-color: var(--accent); }
+.gallery-buttons button:disabled { color: var(--muted); border-color: var(--line); opacity: .6; cursor: default; }
 figcaption { color: var(--muted); font-size: .9rem; margin-top: .4rem; }
 
 @media (max-width: 32rem) {
