@@ -11,6 +11,7 @@ import json
 import re
 import sys
 import tomllib
+import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -65,8 +66,14 @@ def main():
     if doi.lower() in {p.get("doi", "").lower() for p in data["pub"]}:
         raise SystemExit(f"{doi} is already listed.")
     url = "https://api.crossref.org/works/" + urllib.parse.quote(doi)
-    with urllib.request.urlopen(url, timeout=30) as r:
-        entry = to_toml(entry_from_crossref(json.load(r)["message"], doi, theme))
+    try:
+        with urllib.request.urlopen(url, timeout=30) as r:
+            message = json.load(r)["message"]
+    except urllib.error.HTTPError as e:
+        if e.code == 404:
+            raise SystemExit(f"Crossref has no paper with the DOI {doi}. Check it for typos.")
+        raise SystemExit(f"Crossref answered with error {e.code}. Try again in a few minutes.")
+    entry = to_toml(entry_from_crossref(message, doi, theme))
     at = text.index("[[pub]]")
     text = text[:at] + entry + text[at:]
     tomllib.loads(text)  # refuse to save a broken file
