@@ -99,6 +99,12 @@ bio = "Arthi (they/them) is an MSc student at the Institute for Resources, Envir
 # ---------- Alumni ----------
 
 [[person]]
+name = "Shauna Ndoping"
+group = "alumni"
+role = "Undergraduate Student"
+photo = "shauna-n.jpg"
+bio = "Shauna Ndoping was an undergraduate student and research assistant with a Bachelor’s degree in Atmospheric Science. She is passionate about applying her knowledge to address climate and air quality concerns. Her work looks at air quality impacts in off-road engines for fuel switches from standard diesel to renewable fuels. Outside of her current research, Shauna has additional experience in her field in areas such as atmospheric modelling and extreme weather analysis."
+[[person]]
 name = "Dana James"
 group = "alumni"
 role = "Postdoctoral Fellow"
