@@ -1,0 +1,50 @@
+# Builds and publishes the site after every change to main.
+# "Run workflow" on the Actions tab also takes a DOI and adds that paper first.
+name: Update website
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      doi:
+        description: DOI of a paper to add (optional)
+        required: false
+      theme:
+        description: Theme for that paper
+        type: choice
+        options: [justice, energy, toxics, science]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v6
+      - name: Add paper
+        if: inputs.doi != ''
+        env:
+          DOI: ${{ inputs.doi }}
+          THEME: ${{ inputs.theme }}
+        run: |
+          python3 add_pub.py "$DOI" "$THEME"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Add $DOI" content/publications.toml
+          git push
+      - run: python3 build.py
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4

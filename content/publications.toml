@@ -1,0 +1,358 @@
+# Papers, grouped by theme on the page. Within a theme the newest year comes first.
+# Quickest way to add one: python add_pub.py <DOI> <theme>   (or "Update website" on GitHub).
+# By hand: copy a block and change it. doi (or url) and links are optional.
+
+# In authors, underscores underline a LEAP member: _Ren, S._   § marks co-first authors: Wang, Y.§
+
+# Theme short names and their headings, in page order.
+[themes]
+justice = "Air pollution, environmental justice, and climate justice"
+energy = "Energy and mobility transitions"
+toxics = "Fate, transport and governance of toxic contaminants"
+science = "Sustainability science and interdisciplinary research training"
+
+[[pub]]
+year = 2026
+title = "The influence of cannabis cultivation on outdoor air quality: Meteorological drivers in urban VOC-limited regimes"
+theme = "justice"
+authors = "de Ferreyro Monticelli, D., _Bhandari, S._, Brar, J., _Giang, A._ and Zimmerman, N."
+venue = "Environmental Science & Technology: Air, 3(10):2871-2884"
+doi = "10.1021/acsestair.6c00310"
+
+[[pub]]
+year = 2026
+title = "PHIMBYs and the politics of transit-oriented development: Moving beyond the NIMBY-YIMBY binary in Vancouver’s Broadway Plan"
+theme = "energy"
+authors = "Belotti, G., Kandlikar, M., Satterfield, T. and _Giang, A._"
+venue = "Environment and Planning C: Politics and Space"
+doi = "10.1177/23996544261471292"
+
+[[pub]]
+year = 2026
+title = "Double disproportionality in industrial siting in Canada"
+theme = "justice"
+authors = "_Gardner-Frolick, R._, _Ren, S._, Boyd, D.R. and _Giang, A._"
+venue = "iScience, 29(8):116827"
+doi = "10.1016/j.isci.2026.116827"
+
+[[pub]]
+year = 2026
+title = "Navigating risk and resilience: Community leader and care provider perspectives on climate change and health in rural British Columbia"
+theme = "justice"
+authors = "Apantaku, G.O., Buse, C., _Giang, A._, Satterfield, T. and Harrison, M."
+venue = "Journal of Rural Studies, 124:104125"
+doi = "10.1016/j.jrurstud.2026.104125"
+
+[[pub]]
+year = 2026
+title = "Tracing Environmental Equity and Air Pollution Research at ES&T"
+theme = "justice"
+authors = "Marshall, J.D., _Giang, A._ and Ivey, C."
+venue = "Environmental Science & Technology, 60(8):5905-5909. Invited viewpoint"
+doi = "10.1021/acs.est.6c01725"
+
+[[pub]]
+year = 2026
+title = "Modeling to Plan the Future Cities We Desire"
+theme = "energy"
+authors = "_Giang, A._§, Fletcher, S.§ and Edwards, M.R.§"
+venue = "Environmental Science & Technology, 60(44):31171-31173. Invited viewpoint"
+doi = "10.1021/acs.est.6c12645"
+
+[[pub]]
+year = 2025
+title = "Analysis of decision-making around sulfur regulation in marine shipping using the Graph Model for Conflict Resolution"
+theme = "energy"
+authors = "_Philpot, S._, Satterfield, T. and _Giang, A._"
+venue = "Elementa: Science of the Anthropocene, 13(1):00045"
+doi = "10.1525/elementa.2024.00045"
+
+[[pub]]
+year = 2025
+title = "Heat, smoke, and urban health: cooling and cleaner air centres as a tool for adaptation in a Canadian urban region"
+theme = "justice"
+authors = "Apantaku, G.O., Polgar, A., Giroux, F., _Giang, A._, Gladwin, D., Ellis, N."
+venue = "Cities & Health, 9:828-843"
+doi = "10.1080/23748834.2025.2558285"
+
+[[pub]]
+year = 2025
+title = "Impact of residential cooking and heating on temporal changes of black carbon in rural India"
+theme = "justice"
+authors = "_Chakraborty, M._, Jain, S., _Thornton, S._, Äklin, M., _Giang, A._ and Zimmerman, N."
+venue = "Scientific Reports, 15(1):33549"
+doi = "10.1038/s41598-025-18384-1"
+
+[[pub]]
+year = 2025
+title = "Addressing the electric vehicle adoption gap for small fleets: a case study of local energy transitions in British Columbia"
+theme = "energy"
+authors = "_Javed, B._, _Giang, A._, and Kandlikar, M."
+venue = "Case Studies on Transport Policy, 22:101588"
+doi = "10.1016/j.cstp.2025.101588"
+
+[[pub]]
+year = 2025
+title = "Incorporating Community Knowledge into Analysis of Air Quality Monitoring Network Data"
+theme = "justice"
+authors = "_Gardner-Frolick, R._, Jain, S., _Martinussen, N._, Chambliss, S., Jackson, D., Zimmerman, N. and _Giang, A._"
+venue = "Geohealth, 9(7):e2025GH001378"
+doi = "10.1029/2025GH001378"
+
+[[pub]]
+year = 2025
+title = "Following the smell: terpene emission profiles through the cannabis life-cycle"
+theme = "justice"
+authors = "de Ferreyro Monticelli, D., Pham, C., _Bhandari, S._, _Giang, A._, Borduas-Dedekind, N., Zimmerman, N."
+venue = "Environmental Science: Processes & Impacts, 27:1823-1838"
+doi = "10.1039/D5EM00253B"
+
+[[pub]]
+year = 2025
+title = "Expert assessments of maritime shipping decarbonization pathways by 2030 and 2050"
+theme = "energy"
+authors = "_Laskar, I.I._, Dowlatabadi, H., and _Giang, A._"
+venue = "Earth’s Future, 13(4):e2024EF005255"
+doi = "10.1029/2024EF005255"
+
+[[pub]]
+year = 2024
+title = "Inequitable spatial and temporal patterns in the distribution of multiple environmental risks and benefits in Metro Vancouver"
+theme = "justice"
+authors = "_Ren, S._, and _Giang, A._"
+venue = "Geohealth, 8(12):e2024GH001157"
+doi = "10.1029/2024GH001157"
+
+[[pub]]
+year = 2024
+title = "Ambient Air Pollution Exposure and Adult Asthma Incidence: A Systematic Review and Meta-Analysis"
+theme = "justice"
+authors = "Lee, S., Tian, D., Cragg, J.J., Carlsten, C., _Giang, A._, Gill, P.K., Johnson, K.M., Brigham, E."
+venue = "The Lancet Planetary Health, 8(12):e1065-e1078"
+doi = "10.1016/S2542-5196(24)00279-1"
+
+[[pub]]
+year = 2024
+title = "Odor, air quality, and well-being: understanding the urban smellscape using crowd-sourced science"
+theme = "justice"
+authors = "_Bhandari, S._, de Ferreyro Monticelli, D., _Xie, K._, Ramkairsingh, A., _Maher, R._, Eykelbosh, A., Henderson, S., Zimmerman, N. and _Giang A._"
+venue = "Environmental Research: Health, 2(3):035012"
+doi = "10.1088/2752-5309/ad5ded"
+
+[[pub]]
+year = 2024
+title = "Exploring drivers of historic mercury trends in beluga using an ecosystem modeling approach"
+theme = "toxics"
+authors = "_Gillies, E.J._, _Li, M._, Christensen, V., Sora, K.J., Hoover, C., Loseto, L.L., Cheung, W.C., Angot, H., _Giang, A._"
+venue = "ACS Environment Au, 4(5):219-235"
+doi = "10.1021/acsenvironau.3c00072"
+
+[[pub]]
+year = 2024
+title = "Equitable charging infrastructure for electric vehicles: access and experience"
+theme = "energy"
+authors = "_Bhatt, R._, _Javed, B._, _Giang, A._ and Kandlikar, M."
+venue = "Progress in Energy, 6(3):033006"
+doi = "10.1088/2516-1083/ad4b8f"
+
+[[pub]]
+year = 2024
+title = "Historical climate drivers and species’ ecological niche in the Beaufort Sea food web"
+theme = "toxics"
+authors = "Sora, K.J., Wabnitz, C., Steiner, N.S., Sumaila, U.R., Hoover, C., Niemi, A., Loseto, L.L., _Li, M._, _Giang, A._, _Gillies, E._, Reygondeau, G., Cheung, W.W.L."
+venue = "ICES Journal of Marine Science, 82(1):fsae062"
+doi = "10.1093/icesjms/fsae062"
+
+[[pub]]
+year = 2024
+title = "Patterns of air pollution enforcement in Canada: misalignment of priorities and outcomes"
+theme = "justice"
+authors = "_Ewing, C._, _Bertoldi, R._, Boyd, D.R. and _Giang, A._"
+venue = "Elementa: Science of the Anthropocene, 12(1):00062"
+doi = "10.1525/elementa.2023.00062"
+
+[[pub]]
+year = 2024
+title = "Equity and modeling in sustainability science: Examples and opportunities throughout the process"
+theme = "justice"
+authors = "_Giang, A._, Edwards, M.R., Fletcher, S.M., _Gardner-Frolick, R._, Gryba, R., Mathias, J.-D., Venier-Cambron, C, Anderies, J.M., Berglund, E., Carley, S., Erickson, J.S.; Grubert, E. Hadjimichael, A., Hill, J., Mayfield, E., Nock, D., Pikok, K.K.; Saari, R.K., Samudio Lezcano, M., Siddiqi, A., Skerker, J.B., Tessum, C.W."
+venue = "Proceedings of the National Academy of Sciences, 121(13):e2215688121"
+doi = "10.1073/pnas.2215688121"
+
+[[pub]]
+year = 2024
+title = "A forward-looking approach to climate change and the risk of societal collapse"
+theme = "justice"
+authors = "Steel, D., Phillips, C., _Giang, A._ and Mintz-Woo, K."
+venue = "Futures, 103361"
+doi = "10.1016/j.futures.2024.103361"
+
+[[pub]]
+year = 2024
+title = "Bioretention Design Modifications Increase the Simulated Capture of Hydrophobic and Hydrophilic Trace Organic Compounds"
+theme = "toxics"
+authors = "_Rodgers, T.F.M._, Spraakman, S., Wang, Y., Johannessen, C., Scholes, R.C. and _Giang, A._"
+venue = "Environmental Science & Technology, 58(12):5500-5511"
+doi = "10.1021/acs.est.3c10375"
+
+[[pub]]
+year = 2024
+title = "Variability in costs of electrifying passenger cars in Canada"
+theme = "energy"
+authors = "_Javed, B._, Kandlikar, M. and _Giang, A._"
+venue = "Environmental Research: Infrastructure and Sustainability, 4(1):015008"
+doi = "10.1088/2634-4505/ad253e"
+
+[[pub]]
+year = 2024
+title = "Identification of Neighborhood Hotspots via the Cumulative Hazard Index: Results from a Community-Partnered Low-cost Sensor Deployment"
+theme = "justice"
+authors = "Jain, S., _Gardner-Frolick, R._, _Martinussen, N._, Jackson, D., _Giang, A._ and Zimmerman, N."
+venue = "Geohealth, 8(2):e2023GH000935"
+doi = "10.1029/2023GH000935"
+
+[[pub]]
+year = 2023
+title = "Progress in modeling dynamic systems for sustainable development"
+theme = "science"
+authors = "Selin, N.E., _Giang, A._ and Clark, W.C."
+venue = "Proceedings of the National Academy of Sciences, 120(40):e2216656120"
+doi = "10.1073/pnas.2216656120"
+
+[[pub]]
+year = 2023
+title = "Bioretention cells provide a tenfold reduction in 6PPD-quinone mass loadings to receiving waters: Evidence from a field experiment and modeling"
+theme = "toxics"
+authors = "_Rodgers, T._§, Wang, Y.§, Humes, C., Jeronimo, M., Johannessen, C., Spraakman, S., _Giang, A._, Scholes, R."
+venue = "Environmental Science & Technology Letters, 10(7):582-588"
+doi = "10.1021/acs.estlett.3c00203"
+
+[[pub]]
+year = 2023
+title = "Policy approaches to mitigate in-use methane emissions from natural gas use as a marine fuel"
+theme = "energy"
+authors = "_Laskar, I.I._, _Giang, A._"
+venue = "Environmental Research: Infrastructure and Sustainability, 3:025005"
+doi = "10.1088/2634-4505/accf33"
+
+[[pub]]
+year = 2023
+title = "Building sustainability research competencies through scaffolded pathways for undergraduate research experience"
+theme = "science"
+authors = "_Elder, S._, Wittman, H., _Giang, A._"
+venue = "Elementa: Science of the Anthropocene, 11:1"
+doi = "10.1525/elementa.2022.00091"
+
+[[pub]]
+year = 2023
+title = "Performance evaluation of portable dual-spot micro-aethalometers for source identification of Black Carbon aerosols: Application to wildfire smoke and traffic emissions in the Pacific Northwest"
+theme = "justice"
+authors = "_Chakraborty, M._, _Giang, A._ and Zimmerman, N."
+venue = "Atmospheric Measurement Techniques, 16:2333-2352"
+doi = "10.5194/amt-16-2333-2023"
+
+[[pub]]
+year = 2023
+title = "Emissions and Fate of Organophosphate Esters in Outdoor Urban Environments"
+theme = "toxics"
+authors = "_Rodgers, T._, _Giang, A._, Diamond, M., _Gillies, E._, Saini, A."
+venue = "Nature Communications, 14:1175"
+doi = "10.1038/s41467-023-36455-7"
+
+[[pub]]
+year = 2023
+title = "Incentivizing Alternatives to Agricultural Waste Burning in Northern India: Trust, Awareness, and Access as Barriers to Adoption"
+theme = "justice"
+authors = "_Bhatt, R._, _Giang, A._, Kandlikar, M."
+venue = "Environment Systems and Decisions, 43(3):358-370"
+doi = "10.1007/s10669-022-09892-w"
+
+[[pub]]
+year = 2022
+title = "Transdisciplinary and interdisciplinary programmes for collaborative graduate research training"
+theme = "science"
+authors = "_Ramachandran, A._, Abdi, K., _Giang, A._, Gladwin, D. and Ellis, N."
+venue = "Educational Review, 76(4):996-1013"
+doi = "10.1080/00131911.2022.2134312"
+
+[[pub]]
+year = 2022
+title = "Investigating the dynamics of methylmercury bioaccumulation in the Beaufort Sea Shelf food web: a modeling perspective"
+theme = "toxics"
+authors = "_Li, M._, _Gillies, E.J._, Briner, R., Hoover, C.A., Sora, K.J., Loseto, L.L., Walters, W.J., Cheung, W., _Giang, A._"
+venue = "Environmental Science: Processes and Impacts, 24(7):1010-1025"
+doi = "10.1039/D2EM00108J"
+
+[[pub]]
+year = 2022
+title = "Knowledge Hierarchy and Mechanisms of Power in Environmental Impact Assessment: Insights from the Muskrat Falls Hydroelectric Project"
+theme = "toxics"
+authors = "_Barnard-Chumik, H._, _Cappe, N._, _Giang, A._"
+venue = "The Canadian Geographer, 66(3):462-484"
+doi = "10.1111/cag.12758"
+
+[[pub]]
+year = 2022
+title = "Exposure, access, and inequities: Central themes, emerging trends, and key gaps in Canadian environmental justice literature from 2006 to 2017"
+theme = "justice"
+authors = "_Giang, A._§, Boyd, D.R.§, Ono, A., _McIlroy-Young, B._"
+venue = "The Canadian Geographer, 66(3):434-449"
+doi = "10.1111/cag.12754"
+
+[[pub]]
+year = 2022
+title = "Cannabis Cultivation Facilities: A Review of Their Air Quality Impacts from the Occupational to Community Scale"
+theme = "justice"
+authors = "de Ferreyro Monticelli, D., _Bhandari, S._, Eykelbosh, A., Henderson, S.B., _Giang, A._, Zimmerman N."
+venue = "Environmental Science & Technology, 56(5):2880-2896"
+doi = "10.1021/acs.est.1c06372"
+
+[[pub]]
+year = 2022
+title = "Selecting Data Analytic and Modeling Methods to Support Air Pollution and Environmental Justice Investigations: A Critical Review and Guidance Framework"
+theme = "justice"
+authors = "_Gardner-Frolick, R._, Boyd, D. and _Giang, A._"
+venue = "Environmental Science & Technology, 56(5):2843-2860"
+doi = "10.1021/acs.est.1c01739"
+
+[[pub]]
+year = 2021
+title = "Elucidating the community health impacts of odours using citizen science and mobile monitoring"
+theme = "justice"
+authors = "Eykelbosh, A., _Maher, R._, de Ferreyro Monticelli, D., Ramkairsingh, A., Henderson, S., _Giang, A._ and Zimmerman, N."
+venue = "Environmental Health Review, 64(2):24-27"
+doi = "10.5864/d2021-010"
+
+[[pub]]
+year = 2021
+title = "Framing climate change as a human health issue: enough to tip the scale in climate policy?"
+theme = "justice"
+authors = "Rossa-Roccor, V., _Giang, A._ and Kershaw, P."
+venue = "The Lancet Planetary Health, 5(8):e553-e559"
+doi = "10.1016/S2542-5196(21)00113-3"
+
+[[pub]]
+year = 2021
+title = "Repair Failures Call for New Policies to Tackle Leaky Natural Gas Distribution Systems"
+theme = "energy"
+authors = "Edwards, M.R., _Giang, A._, Macey, G.P., Magavi, Z., Nicholas, D., Ackley, R. and Schulman, A."
+venue = "Environmental Science & Technology, 55(10):6561-6570"
+doi = "10.1021/acs.est.0c07531"
+
+[[pub]]
+year = 2021
+title = "Exploring Scientists’ Values by Analyzing How They Frame Nature and Uncertainty"
+theme = "toxics"
+authors = "Vazquez, M., McIlroy‐Young, B., Steel, D., _Giang, A._ and Öberg, G."
+venue = "Risk Analysis, 41(11):2094-2111"
+doi = "10.1111/risa.13701"
+
+[[pub]]
+year = 2020
+title = "Cumulative air pollution indicators highlight unique patterns of injustice in urban Canada"
+theme = "justice"
+authors = "_Giang, A._ and _Castellani, K._"
+venue = "Environmental Research Letters, 15(12):124063"
+doi = "10.1088/1748-9326/abcac5"
+links = { Data = "https://doi.org/10.5281/zenodo.4007391" }
+

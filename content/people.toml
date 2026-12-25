@@ -1,0 +1,269 @@
+# Everyone in the group. Order here is the order on the page.
+# Someone new: copy a block, change it, put their photo in static/people/.
+# Someone leaves: change group to "alumni" and move the block below "Alumni".
+# group is "current", "affiliate" or "alumni".
+#
+# Optional lines (delete the ones you don't need):
+#   photo = "first-last.jpg"            put the image in static/people/
+#   email = "name@ubc.ca"
+#   cv = "first-last-cv.pdf"            put the file in static/files/
+#   website = "https://example.com"
+#   links = { "Google Scholar" = "https://...", Poster = "first-last-poster.pdf" }
+#   bio = "..."
+# cv, website and links each take a web address or the name of a file in static/files/.
+# Keep links on one line, and put quotes around a label that has a space in it.
+
+# ---------- Current ----------
+
+[[person]]
+name = "Amanda Giang"
+group = "current"
+role = "Associate Professor"
+photo = "amanda-giang.jpg"
+email = "amanda.giang@ubc.ca"
+cv = "amanda-giang-cv.pdf"
+website = "https://agiang.com"
+bio = "Amanda (she/her) is an associate professor in the <a href=\"http://ires.ubc.ca\">Institute for Resources, Environment and Sustainability</a> and <a href=\"http://mech.ubc.ca\">Department of Mechanical Engineering</a> at UBC. She is interested in how environmental assessment processes can better empower communities and inform policy decision-making."
+
+[[person]]
+name = "Rei Bertoldi"
+group = "current"
+role = "PhD student"
+photo = "rei-bertoldi.jpg"
+bio = "Rei Bertoldi is a PhD student at UBC’s Institute of Resources, Environment, and Sustainability. Her research focuses on better estimating highly spatially and temporally complex environmental phenomena, like air pollution, for exposure assessment and policy decision making. She holds a MS in Public Policy from the Harris School of Public Policy at the University of Chicago and a BA in Science and Technology Studies from the University of California, Davis."
+
+[[person]]
+name = "Manvi Bhalla"
+group = "current"
+role = "PhD student"
+photo = "manvi-bhalla.jpg"
+email = "manvi.bhalla@ubc.ca"
+bio = "Manvi (she/her) is an activist-scholar with extensive intersectional community organizing experience. She is recognized as one of Canada’s ‘Top 25 Under 25’ environmentalists, ‘Top 30 Under 30’ sustainability leaders and was honoured with the ‘Eco-Hero of the Year’ award in 2022. She co-founded Shake Up The Establishment, a national nonprofit dedicated to climate justice &amp; political advocacy, alongside missINFORMED, a nonprofit focused on health promotion for women and gender-diverse peoples. She is on advisory committees for the Canadian Coalition for Environment and Climate Justice, The Harbour and Youth Climate Corps. Alongside her advocacy in environmental justice, Manvi is a published health researcher who works to centre decolonized approaches. During her MSc, her research investigated barriers towards climate action within the public health sector. Presently, she is a PhD student at University of British Columbia with SSHRC Doctoral Fellowship funding, alongside being a research mentor in the Climate Justice Research Collaborative."
+
+[[person]]
+name = "Morgan Frey"
+group = "current"
+role = "MSc student"
+photo = "morgan-frey.jpg"
+bio = "Morgan (He/Him) is an MSc student at the Institute for Resources, Environment, and Sustainability (IRES), under the supervision of Dr. Amanda Giang. He holds an undergraduate degree in Environmental Science from UBC, with a focus on land, air, and water systems. He has previously conducted research mapping ambient PM2.5 and Black Carbon concentrations to identify high pollution zones in Sechelt, BC. He is particularly passionate about air quality research at the intersection of science, policy, and public communication. He is interested in developing tools and approaches that make environmental data accessible, with the goal of empowering communities to better understand and manage the health impacts of air pollution. Outside of his academic work, he enjoys skiing, hiking, and cooking."
+
+[[person]]
+name = "Daniel Marfo"
+group = "current"
+role = "MASc student"
+photo = "daniel-marfo.jpg"
+bio = "Daniel Marfo is an MASc student in the Department of Mechanical Engineering. He completed his bachelors degree in Mechanical Engineering at Kwame Nkrumah University of Science and Technology (KNUST), Ghana. His broader research interest lies in decarbonizing mobility, with a specific focus on identifying sustainable transportation alternatives through machine learning analysis of travel behavior. He is supervised by Amanda. His work aims to inform and shape policy interventions in transportation and planning particularly for the City of Burnaby, Canada."
+
+[[person]]
+name = "Nika Martinussen"
+group = "current"
+role = "MSc student"
+photo = "nika-martinussen.jpg"
+bio = "Nika (she/her) is a MSc student supervised by Professor Amanda Giang at the Institute of Resources, Environment, and Sustainability. She received her BASc in Engineering Physics at UBC in 2025, and her past affiliations include the Integrated Research in Energy, Air, Climate and Health Lab (UBC, lead by Professor Naomi Zimmerman), National Research Council Canada, and Polar Knowledge Canada. Nika’s work at IRES broadly examines how NaTech (Natural Hazard-Triggered Technological Accidents) affect industrial air pollution at local and national scales, and how Indigenous knowledge and expertise can transform current systems of chemical risk management. Outside of being an air pollution nerd, Nika enjoys reading, and supporting her community in harm reduction and housing services."
+
+[[person]]
+name = "Shuoqi Ren"
+group = "current"
+role = "PhD student"
+photo = "shuoqi-ren.jpg"
+email = "shqren@student.ubc.ca"
+bio = "Shuoqi Ren is a PhD student in Institute for Resources, Environment, and Sustainability supervised by Dr. Amanda. She completed a bachelor's degree in forestry from the University of British Columbia (UBC) in Canada and a bachelor's degree in agriculture from Northeast Forestry University (NEFU) in China, and MSc in IRES at UBC. She has interned at World Wild Fund (WWF) China Amur-Heilong Ecoregion Complex Program to involve in and promote environmental and species protection. Her diverse undergraduate education background and working experience bring her interests in environmental assessment and decision-making research. Her research topic in LEAP is geospatial analysis on air pollution and environmental justice. Her broad interests are environmental modeling and visualization, specific in developing cumulative indicators to assess environmental quality."
+
+[[person]]
+name = "Lisa Warum"
+group = "current"
+role = "MSc student"
+photo = "lisa-warum.jpg"
+bio = "Lisa (she/her) is a Master's student in Atmospheric Sciences studying how air pollution mixtures are currently assessed in decision-making contexts through data analyses and visualizations. In her work, she applies a range of methods, from multivariate statistical analyses to qualitative interviews, with the intention of generating actionable insights for decision-informing audiences. She is strongly motivated to make her research useful and accessible, and therefore places high value on science communication and education. She has a Bachelor's degree in Environmental Sciences from Wageningen University, where she focused her thesis on carbon capture and utilization."
+
+[[person]]
+name = "Yasamin Sharifi"
+group = "current"
+role = "PhD student"
+photo = "yasamin-sharifi.jpg"
+email = "yasamin.sharifi@ubc.ca"
+bio = "Yasamin Sharifi is a Ph.D. student in the Department of Mechanical Engineering. She recently completed her master's degree in energy system engineering from Shahid Beheshti University in Iran, Tehran. Under the joint supervision of Dr. Amanda Giang and Dr. Naomi Zimmerman, she aims to contribute to sustainable urban planning and transportation policies. Yasamin's research focuses on urban freight emissions mitigation and policy implications in Metro Vancouver, specifically marine, rail, and heavy-duty trucks. With a passion for interdisciplinary work, Yasamin strives to address the complex relationship between energy systems, environmental impact, and policymaking."
+
+# ---------- Alumni ----------
+
+[[person]]
+name = "Dana James"
+group = "alumni"
+role = "Postdoctoral Fellow"
+photo = "dana-james.jpg"
+bio = "Dana was a postdoctoral research fellow at the Institute for Resources, Environment and Sustainability (IRES) at the University of British Columbia (UBC). In the LEAP Lab, her work supported the multi-institutional Transforming Chemical Risk Management with Indigenous Expertise project, with a focus on re-imagining approaches to environmental risk, policy, and governance by centering Inuit knowledge and experience. Her previous community-engaged research has examined how to scale out agroecology across Latin America, and how Indigenous-led conservation initiatives (such as IPCAs) can advance Indigenous food sovereignty. She also brings practitioner experience from the NGO sector, where she worked to support young peoples’ environmental rights and climate justice advocacy. She holds a PhD from IRES at UBC."
+
+[[person]]
+name = "Imranul Laskar"
+group = "alumni"
+role = "PhD student"
+photo = "imranul-laskar.jpg"
+bio = "Imranul completed his PhD in the Institute for Resources, Environment and Sustainability at UBC. His research focused on global shipping emissions and investigating potential air quality co-benefits and trade-offs for future climate and air quality policies. He was previously affiliated with the University of Alberta where he completed an MSc in Environmental Engineering and held several research and leadership positions in air pollution control and exposure assessment, waste management, and sustainability. He has also worked with municipalities, consulting and industries on air quality analysis, environmental site assessments, and wastewater treatment. Imranul is passionate about soccer and enjoys reading, numismatics, board/video games, hiking, and conversations on general current affairs."
+
+[[person]]
+name = "Rudri Bhatt"
+group = "alumni"
+role = "PhD student"
+photo = "rudri-bhatt.jpg"
+bio = "Rudri completed her MSc and PhD at the Institute for Resources, Environment and Sustainability. She completed her BSc in Civil and Environmental Engineering from Technion- Israel Institute of Technology. Rudri is interested in working towards improved air quality and energy security. Her research at IRES focused on looking at alternatives to agricultural residue burning in Punjab and the Indo-Gangetic plane."
+
+[[person]]
+name = "Simone Philpot"
+group = "alumni"
+role = "Postdoctoral Fellow"
+photo = "simone-philpot.jpg"
+bio = "Simone Philpot was a Postdoctoral Research Fellow at the Institute for Resources, Environment and Sustainability. Simone merges systems modelling and qualitative research techniques to examine environmental management and planning issues. She also works to integrate a range of real-world decision motivators into decision support systems. At the Lab for Environmental Assessment and Policy She is developing a technology assessment framework for marine shipping that captures environmental impacts. Previously, Simone completed a Postdoctoral Fellowship in the University of Waterloo’s Department of Systems Design Engineering where she investigated resources management conflicts. She holds a Ph.D in Geography and Environmental Management with specialized training in collaborative water management, from the University of Waterloo."
+
+[[person]]
+name = "Zixuan Liu"
+group = "alumni"
+role = "MSc Student"
+photo = "zixuan-liu.jpg"
+bio = "Zixuan Liu was a Master's student at the Institute for Resources, Environment and Sustainability supervised by Professor Amanda Giang. She completed her first MSc in Public Policy at UCL in 2020 with a research interest in the impact of foreign direct investment on industrial waste pollution. Zixuan gained research experience and developed problem-solving and negotiation skills from working as a consultant at an international risk consulting firm. She is currently assisting in Pathways to Zero Impact Shipping, focusing on comparative evaluation process development and technology evaluation case studies."
+
+[[person]]
+name = "Bassam Javed"
+group = "alumni"
+role = "PhD Student"
+photo = "bassam-javed.jpg"
+bio = "Bassam was a PhD student at UBC’s Institute for Resources, Environment, and Sustainability. His research focuses on analysis of energy policy in India. Prior to his PhD, Bassam worked at a school district, providing energy management for its facilities and engaging students in environmental sustainability initiatives. Bassam also previously held technical and leadership roles in the natural resources industry. He enjoys volunteerism, reading, and martial arts."
+
+[[person]]
+name = "Mrinmoy Chakraborty"
+group = "alumni"
+role = "PhD Student"
+photo = "mrinmoy-chakraborty.jpg"
+bio = "Mrinmoy was a PhD student in the Department of Mechanical Engineering jointly supervised by Prof. Naomi Zimmerman. He has completed masters in environmental engineering and management from Indian Institute of Technology Kanpur and undergraduate studies in Civil Engineering at West Bengal University of Technology, Kolkata. He is interested in working with field observations of air pollutants using low cost sensors and evaluating the energy policies with the help of chemical transport models. His focus was on the tools for assessing energy and health policies in developing countries like India using both numerical simulations and field studies."
+
+[[person]]
+name = "Rivkah Gardner-Frolick"
+group = "alumni"
+role = "PhD Student"
+photo = "rivkah-gardner-frolick.jpg"
+bio = "Rivkah was a PhD student in the Department of Mechanical Engineering and was jointly supervised by Dr. Amanda Giang and Dr. David Boyd. She holds a BS in Civil Engineering from Rice University. She recently completed an MS in Environmental and Water Resources Engineering from the University of Texas at Austin under Dr. Joshua Apte. Her research focused on air quality modeling of industrial chemicals and related environmental justice issues."
+
+[[person]]
+name = "Joaquín Gutiérrez Díaz"
+group = "alumni"
+role = "Undergraduate student"
+photo = "joaquin-gutierrez-diaz.jpg"
+bio = "Joaquin (he/him) completed an undergraduate degree in the Integrated Sciences Program. His primary focus is on the field of climate change science and sustainability. He is interested in the intersection of climate science and sustainability to inform interdisciplinary climate change policy. His research, under the joint supervision of Dr. Amanda Giang and Dr. Milind Kandlikar, focuses on evaluating the effectiveness of carbon offsets as a strategy for mitigating climate change."
+
+[[person]]
+name = "Tim Rodgers"
+group = "alumni"
+role = "Postdoctoral Fellow"
+photo = "tim-rodgers.jpg"
+bio = "Tim completed an NSERC postdoctoral fellowship in the Institute for Resources, Environment and Sustainability at UBC in 2023. His research looks at the fate and behaviour of toxic chemicals in the environment, with a focus on how policy tools impact chemicals emissions and human/environmental exposure"
+
+[[person]]
+name = "Sahil Bhandari"
+group = "alumni"
+role = "Postdoctoral Fellow"
+photo = "sahil-bhandari.jpg"
+bio = "Sahil completed a postdoctoral fellowship in the LEAP team in 2023, working on the SmellVan project, linking odor reports to air quality and health indicators. He went to the Indian Institute of Technology (IIT) Kanpur to pursue a Bachelor of Technology in Chemical Engineering. In the undergraduate program, Sahil explored multiple careers, such as sustainability in business (interned at ITC Limited), management (admitted to the Indian Institute of Management, Bangalore), and research (added a year to the bachelor’s program to pursue a Master’s in Technology). Under the guidance of Dr. Y. M. Joshi, Sahil pursued challenging computational research on the rheology of complex fluids and moved to UT Austin to continue his tryst with research. At UT, Sahil jumped into the field of atmospheric science with the Delhi Aerosol Supersite (DAS) study–an unparalleled study collecting air pollution data in Delhi, India—the most polluted megacity in the world. As a part of DAS, Sahil helped to support the state-of-the-art instrumentation and collect high time resolution datasets on fine particulate matter in Delhi. Having built an expertise in receptor modeling, over the next few years at UBC, Sahil hopes to build an expertise in source-oriented modeling and attempt to combine citizen science reports (semi-qualitative data), with ground-based monitoring and satellite datasets. In the PhD program, Sahil interned at the South Coast Air Quality Management District in California, an experience that cemented his interest in research-in-policy positions in government application-focused settings. Eventually, Sahil hopes to actively shape environmental policy and contribute to organizations designing and implementing targeted solutions to tackle air pollution and climate change."
+
+[[person]]
+name = "Kana Kawanishi"
+group = "alumni"
+role = "Undergraduate student"
+photo = "kana-kawanishi.jpg"
+bio = "Kana completed a dual degree in B.Sc Natural Resources Conservation and Masters in Management. She is interested in diverse sustainability topics, including land use management, green building, and zero waste, as well as map making. In the LEAP Group, she assists in conducting spatiotemporal analysis to study the relationship between the sources of odorous pollutants and their impact zones."
+
+[[person]]
+name = "Emma Gillies"
+group = "alumni"
+role = "MSc Student"
+photo = "emma-gillies.jpg"
+bio = "Emma Gillies completed her MSc degree at the University of British Columbia's Institute for Resources, Environment and Sustainability in 2022. Her research involved modelling mercury contamination in the Beaufort Sea beluga food web using Indigenous Knowledge and Western Science. Emma holds a first-class honours degree in environmental biology from McGill University, where she completed a thesis on freshwater microplastic pollution and gained work experience in journalism, international relations, ecological research, environmental consulting, and computer science. Emma is particularly interested in ecotoxicology and environmental policy and is eager to use data science and community consultation to explore the connections between environmental and public health."
+
+[[person]]
+name = "Sara Elder"
+group = "alumni"
+role = "Postdoctoral Fellow"
+photo = "sara-elder.jpg"
+bio = "Sara Elder completed a postdoctoral fellowship at the Institute for Resources, Environment and Sustainability at UBC in 2021. She specializes in understanding the local social and environmental impacts of global supply chain governance, with a focus on agricultural producers and workers in the global South. Her work bridges theoretical insights from development studies, sustainable food systems, and private governance, while being rooted in field research with commodity producers. She has led projects in Rwanda and Nicaragua, and worked with communities in Bolivia, South Africa, Kenya, and Tanzania. She is active in publishing her scholarly contributions, and is dedicated to mobilizing scientific knowledge in policy, including through her postdoctoral work with the BC Ministry of Agriculture and as a Technical Officer with the International Labour Organization. She is currently leading research on the impact of voluntary sustainability standards on market access and poverty of smallholder farmers with the International Institute for Sustainable Development (IISD). She is committed to effective teaching and mentoring, and is currently designing a new course in socio-ecological systems research for undergraduate students to gain hands-on experience conducting interdisciplinary research. She holds a PhD in Resources, Environment and Sustainability from UBC (2016), an MA in Resource Management and Environmental Studies (UBC, 2010) and a BA in International Relations (UBC, 2004)."
+
+[[person]]
+name = "Erika Luna"
+group = "alumni"
+role = "MSc Student"
+photo = "erika-luna.jpg"
+bio = "Erika Luna completed her MSc in 2021 under the supervision of Dr. Amanda Giang and Dr. Navin Ramankutty. She holds a BSc in Earth and Environmental Sciences from the National Autonomous University of Mexico (UNAM). Erika has gained research experience from working as Research Assistant at different universities across North America where she studied a variety of socio-environmental problems. These past research experiences contributed to build her passion on data science and food security. Her project at both LEAP and LUGE labs was focused on agricultural crop diversity in Mexico."
+
+[[person]]
+name = "Claire Ewing"
+group = "alumni"
+role = "MSc Student"
+photo = "claire-ewing.jpg"
+bio = "Claire completed her MSc in 2021, supervised by Dr. David Boyd and Dr. Amanda Giang. Claire is interested in ecology, environmental policy, environmental justice, and more. Her research focuses on the law enforcement dimensions of environmental justice and air pollution in Canada. Before matriculating to IRES, Claire studied Politics and International Affairs at Wake Forest University, with minors in Biology and Environmental Studies. There, she researched the deforestation caused by artisanal-scale gold mining with Dr. Miles Silman's lab, and completed her undergraduate thesis on the effect of the US-China trade wars on the solar panel industry. Outside of Academia, Claire has worked on water conservation with a Coloradan water utility, sustainability in private companies with Xanterra Parks and Recreation, and more."
+
+[[person]]
+name = "Rochelle Maher"
+group = "alumni"
+role = "Undergraduate Student"
+photo = "rochelle-maher.jpg"
+bio = "I am a fourth year undergraduate, doing a Combined Honours in Physics and Mathematics, as well as the Master of Management Dual Degree program. To mitigate impacts of anthropogenic climate change on the environment and at-risk populations, I want to use my skills to do research regarding the climate crisis in order to inform policy-making. Through my Honours Thesis, I am using back trajectory analysis based on public odour reports in order to identify major odour sources in Metro Vancouver."
+
+[[person]]
+name = "Sophie Thornton"
+group = "alumni"
+role = "Undergraduate Student"
+photo = "sophie-thornton.jpg"
+bio = "Sophie is an undergraduate student working on her degree in Environmental Sciences with a minor in Health and Society. She’s passionate about climate change and planetary health. On the weekends, you can find Sophie doing pretty much anything outdoors, or frequenting her favourite coffee shops!"
+
+[[person]]
+name = "Hannah Barnard-Chumik"
+group = "alumni"
+role = "MSc Student"
+photo = "hannah-barnard-chumik.jpg"
+bio = "Hannah graduated with her Master of Science at IRES in 2020. She completed her undergraduate degree in human and conservation biology at the University of Toronto in 2017. Hannah is excited to work on tackling global environmental policy issues, such as mercury pollution, sustainable development, and climate change."
+
+[[person]]
+name = "Kaity Castellani"
+group = "alumni"
+role = "Geospatial Data Coordinator and Analyst"
+photo = "kaity-castellani.jpg"
+bio = "My undergraduate in natural resources conservation promoted my development of an unassailable affinity for the temperate rainforests of the Pacific Northwest - it’s no wonder I can’t bring myself to leave the beauty that surrounds this city! Traveling internationally highlighted the disparity of air quality that exists across countries and smaller geographical areas. This drove me to study air pollution in China before and throughout my masters in geomatics, and now across Canada - where the same under-appreciated fortune is seldom granted. My current work with Dr. Amanda Giang and Dr. David Boyd seeks to provide a preliminary assessment of environmental justice across Canada with respect to air pollution, and will lay the groundwork for the inclusion of a multitude of other variables and outcomes."
+
+[[person]]
+name = "Carlina Kim"
+group = "alumni"
+role = "Undergraduate Student"
+photo = "carlina-kim.jpg"
+bio = "Carlina is in her 5th year of Environmental Sciences at UBC concentrating in land, air, and water systems. She is interested in the impact science has on policy and how research can be translated to implement better climate change solutions. She is excited to be a part of the LEAP team to work on air pollution and climate change research. Her research is focused on industrial air pollution in Canada focusing on oil refineries and identifying potential \"super emitters\". She hopes to develop hypotheses for their existence and identify how marginalized communities are affected from the distribution of production of these environmental hazards."
+
+[[person]]
+name = "Chrysen Park"
+group = "alumni"
+role = "Undergraduate Student"
+photo = "chrysen-park.jpg"
+bio = "I am currently in my 5th year and majoring in integrated sciences. My major is an integration of Computer Science and Environmental Science. I am very interested in how we can make energy usage more efficient, and clean through new technologies. The past research I was involved in at IRES was focused on data visualization pertaining to the concentration of air pollutants in Canada. I assisted in the construction of an interactive mapping application that was made to pinpoint where environmental injustices were happening specific to air pollution."
+
+[[person]]
+name = "Miling Li"
+group = "alumni"
+role = "Postdoctoral Fellow"
+photo = "miling-li.jpg"
+bio = "My primary research interests lie in the linkages between marine ecosystem and human health. Focusing on how anthropogenic environmental changes could affect the biogeochemical cycling of contaminants and the associated impacts on human health.Now working on NCP project ‘The Influences of Environmental Changes on Levels and Trends of Methylmercury in Beaufort Beluga Food Web’. Previous PDF at Department of Earth, Ocean, and Atmospheric Sciences, &amp; Institute of Oceans and Fisheries at UBC. PhD from Environmental Health, Harvard University."
+
+[[person]]
+name = "Ashton Kerr"
+group = "alumni"
+role = "Undergraduate Student"
+photo = "ashton-kerr.jpg"
+bio = "Ashton recently completed her 4th year of a BSc in Environmental Sciences at UBC with a concentration in Land, Air and Water and will be graduating in November 2020. She is interested in exploring ways to effectively engage the public in climate change and other complex environmental issues we face today. She is currently assisting in interdisciplinary research related to air pollution emissions from agriculture."
+
+[[person]]
+name = "Joy Du"
+group = "alumni"
+role = "Undergraduate Student"
+photo = "joy-du.jpg"
+bio = "Joy is in her last year of undergraduate study at UBC, majoring in Biology and minoring in Psychology. She is interested in ecological conservation and environmental justice across cultures. Joy also expresses passion in health restoration through her clinical experiences. She’s currently helping with Bassam’s research, concentrating on policy and data analysis in electric vehicles in China."
+
+[[person]]
+name = "Gabby Doebeli"
+group = "alumni"
+role = "Undergraduate Student"
+photo = "gabby-doebeli.jpg"
+bio = "I studied Environmental Sciences and Human Geography. I am interested in feminist political ecology and the intersections of nature, power and policy. Currently, my research is centred on Canadian energy politics. I am focusing on the Trans Mountain pipeline as a case study to examine environmental assessments through the lenses of settler colonialism and legal geographies."

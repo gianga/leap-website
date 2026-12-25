@@ -1,0 +1,127 @@
+# The photo page, top to bottom. To add one, put the file in static/photos/ and add a block.
+# alt describes the photo for people who cannot see it. caption is optional and shows below it.
+
+[[photo]]
+file = "photo-01.jpg"
+caption = "2025 Lab Retreat"
+alt = "Group members standing in a wood-panelled room"
+
+[[photo]]
+file = "photo-02.jpg"
+caption = "Lab blueberry picking"
+alt = "A group member among rows of blueberry bushes"
+
+[[photo]]
+file = "photo-03.jpg"
+caption = "Lab craft social"
+alt = "Group members painting around a table covered in art supplies"
+
+[[photo]]
+file = "photo-04.jpg"
+caption = "Lab holiday market trip"
+alt = "Group members at an outdoor night market with string lights and a yellow crane"
+
+[[photo]]
+file = "photo-05.jpg"
+caption = "Lab crafts!"
+alt = "Paintings and decorated shells made by the group"
+
+[[photo]]
+file = "photo-06.jpg"
+caption = "Lab mug making"
+alt = "Six group members with the mugs they made in a pottery studio"
+
+[[photo]]
+file = "photo-07.jpg"
+caption = "End of term hot pot social"
+alt = "Group members around a table sharing hot pot"
+
+[[photo]]
+file = "photo-08.jpg"
+caption = "Yeti mugs!"
+alt = "Five handmade mugs with yeti faces and horns"
+
+[[photo]]
+file = "photo-09.jpg"
+caption = "Farewell party for Simone!"
+alt = "Group members along a long restaurant table"
+
+[[photo]]
+file = "photo-10.jpg"
+caption = "Group hike, Cleveland Dam"
+alt = "Five group members (and one honourary dog member) stand in front of the dam"
+
+[[photo]]
+file = "photo-11.jpg"
+caption = "Summer social 2023"
+alt = "8 group members sit at a long table eating Indian food"
+
+[[photo]]
+file = "photo-12.jpg"
+caption = "Group visit to the Capilano Salmon Hatchery"
+alt = "Five group members (and one honourary dog member) stand in front of rocks and trees"
+
+[[photo]]
+file = "photo-13.jpg"
+caption = "Group pumpkin picking social 2022"
+alt = "8 LEAP group members posing for a picture in front of trees during sunset"
+
+[[photo]]
+file = "photo-14.jpg"
+caption = "Post-MSc defense celebration for Emma Gillies!"
+alt = "Five people around a table with drinks and food"
+
+[[photo]]
+file = "photo-15.jpg"
+caption = "Rivkah Gardner-Frolick, Nika Martinussen, and Sakshi Jain install an air quality monitor as part of their community-based study with the Strathcona Residents Association"
+alt = "Three individuals wearing masks and winter jackets stand in front of a residential fence with an air quality monitor attached to the fence."
+
+[[photo]]
+file = "photo-16.jpg"
+caption = "Tim collecting storm water samples with City of Van partner Cassandra"
+alt = "Two people standing next to stormwater infrastructure in rain jackets"
+
+[[photo]]
+file = "photo-17.jpg"
+caption = "Emma Gillies graduation"
+alt = "Emma Gillies and Amanda Giang at graduation, Emma wears black cap and gown and holds flowers, Amanda is in grey and red regalia"
+
+[[photo]]
+file = "photo-18.jpg"
+caption = "Claire Ewing and Erika Luna-Perez graduation!"
+alt = "Two students in black graduation cap and gowns with their faculty advisor in grey, red, and blue regalia"
+
+[[photo]]
+file = "photo-19.jpg"
+caption = "Claire Ewing defense ice cream celebration at Rain or Shine"
+alt = "7 LEAP members pose in front of Rain or Shine Ice Cream in the rain"
+
+[[photo]]
+file = "photo-20.jpg"
+caption = "Nika Martinussen presents a poster at the Undergraduate Research Conference, with graduate student mentors Rivkah Gardner Frolick and Sakshi Jain"
+alt = "Three students stand in front of a poster at a scientific conference"
+
+[[photo]]
+file = "photo-21.jpg"
+caption = "Claire Ewing and Erika Luna-Perez graduation"
+alt = "Three Master's student graduates in black caps and gowns"
+
+[[photo]]
+file = "photo-22.jpg"
+caption = "LEAP dinner"
+alt = "10 LEAP group members pose in front of a dark high top table"
+
+[[photo]]
+file = "photo-23.jpg"
+caption = "Joint Thanksgiving party with iReach lab!"
+alt = "Group members around a table at a Thanksgiving dinner"
+
+[[photo]]
+file = "photo-24.jpg"
+caption = "Mouse the cat (iREACH lab mascot)"
+alt = "An orange cat sitting on a green cushion"
+
+[[photo]]
+file = "photo-25.jpg"
+caption = "End of 2022 group hot pot social"
+alt = "Six people around a table eating hot pot for dinner, two on the left, four on the right"
