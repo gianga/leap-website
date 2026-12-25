@@ -12,14 +12,6 @@ toxics = "Fate, transport and governance of toxic contaminants"
 science = "Sustainability science and interdisciplinary research training"
 
 [[pub]]
-year = 2015
-title = "Benefits of mercury controls for the United States"
-theme = "toxics"
-authors = "_Giang, A._, Selin, N.E."
-venue = "Proceedings of the National Academy of Sciences"
-doi = "10.1073/pnas.1514395113"
-
-[[pub]]
 year = 2026
 title = "The influence of cannabis cultivation on outdoor air quality: Meteorological drivers in urban VOC-limited regimes"
 theme = "justice"
