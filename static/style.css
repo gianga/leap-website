@@ -25,8 +25,8 @@ header {
   display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem 2rem;
   padding-top: 1.25rem; padding-bottom: 1rem;
 }
-.logo { font-size: 1.25rem; letter-spacing: .18em; color: var(--ink); text-decoration: none; }
-nav { display: flex; flex-wrap: wrap; gap: .1rem 1.1rem; }
+.logo { font-size: 1rem; letter-spacing: .2em; color: var(--ink); text-decoration: none; }
+nav { display: flex; flex-wrap: wrap; gap: .1rem 1.1rem; font-size: .92rem; }
 @media (min-width: 52rem) {  /* menu at the right edge; on narrower screens it sits under the name */
   header { max-width: none; }
   nav { margin-left: auto; }
@@ -38,7 +38,7 @@ main { padding-top: 1.5rem; padding-bottom: 3rem; }
 footer { color: var(--muted); font-size: .9rem; border-top: 1px solid var(--line); padding-top: 1rem; padding-bottom: 2rem; }
 a { color: var(--accent); }
 h1, h2, h3, .logo { font-weight: 600; }
-h1, h2, .logo { font-family: "Newsreader", Georgia, serif; }
+h1, h2 { font-family: "Newsreader", Georgia, serif; }
 h1, h2, h3 { line-height: 1.25; text-wrap: balance; }
 h1 { font-size: 2rem; margin: 0 0 1.25rem; }
 h2 { font-size: 1.35rem; margin: 2.5rem 0 1rem; }
