@@ -9,6 +9,7 @@
   --accent: #2f6b45;  /* links and menu; from the forest in hero.jpg, more saturated */
   --line: #d5dddd;
   --bg: #fff;
+  --edge: clamp(1.25rem, 4vw, 4rem);  /* space between the page's content and the window */
 }
 * { box-sizing: border-box; }
 body {
@@ -18,7 +19,7 @@ body {
   font: 16.5px/1.55 "Noto Sans", system-ui, sans-serif;
   overflow-x: clip;
 }
-header, main, footer { max-width: 60rem; margin: 0 auto; padding: 0 1.25rem; }
+header, main, footer { max-width: 57.5rem; margin: 0 var(--edge); }
 header {
   display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem 2rem;
   padding-top: 1.25rem; padding-bottom: 1rem;
@@ -40,7 +41,7 @@ h3 { font-size: 1.05rem; margin: 0; }
 p, main > ul { max-width: 42rem; }
 img { max-width: 100%; }
 
-.hero { position: relative; width: 100vw; margin: -1.5rem 0 1rem calc(50% - 50vw); min-height: clamp(26rem, 46vw, 38rem); }
+.hero { position: relative; width: 100vw; margin: -1.5rem 0 1rem calc(-1 * var(--edge)); min-height: clamp(26rem, 46vw, 38rem); }
 .hero img {
   position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
   -webkit-mask-image: linear-gradient(#000 55%, transparent); mask-image: linear-gradient(#000 55%, transparent);
@@ -50,7 +51,7 @@ img { max-width: 100%; }
   background: linear-gradient(100deg, rgb(8 32 44 / .72), rgb(8 32 44 / .3) 50%, transparent 72%);
   -webkit-mask-image: linear-gradient(#000 45%, transparent 90%); mask-image: linear-gradient(#000 45%, transparent 90%);
 }
-.hero div { position: relative; z-index: 2; max-width: 60rem; margin: 0 auto; padding: 3.5rem 1.25rem; color: #fff; }
+.hero div { position: relative; z-index: 2; padding: 3.5rem var(--edge); color: #fff; }
 .hero h1 { max-width: 15em; font-size: clamp(1.8rem, 4vw, 3rem); line-height: 1.12; }
 .hero p { max-width: 24em; margin: 0; font-size: 1.3rem; }
 .hero h1 { margin-bottom: .9rem; }
